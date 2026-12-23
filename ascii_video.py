@@ -6,7 +6,7 @@ import numpy as np
 
 CHARS = " .'`^,:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 WIDTH = 100
-video = cv2.VideoCapture("video/vid08.mp4")
+video = cv2.VideoCapture("video.mp4")
 fps = video.get(cv2.CAP_PROP_FPS)
 delay = 1 / fps if fps > 0 else 1 / 30
 os.system("")
